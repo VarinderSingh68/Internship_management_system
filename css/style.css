@@ -1,0 +1,167 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	background: #eef1f5;
+	color: #222;
+}
+
+.topbar {
+	background: #1a3c6e;
+	color: #fff;
+	padding: 14px 30px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.topbar h1 {
+	font-size: 20px;
+}
+
+.topbar a {
+	color: #fff;
+	text-decoration: none;
+	margin-left: 18px;
+	font-size: 14px;
+}
+
+.topbar a:hover {
+	text-decoration: underline;
+}
+
+.container {
+	max-width: 950px;
+	margin: 30px auto;
+	background: #fff;
+	padding: 25px 35px;
+	border-radius: 4px;
+	box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+}
+
+.menu-grid {
+	display: flex;
+	gap: 20px;
+	flex-wrap: wrap;
+	margin-top: 20px;
+}
+
+.menu-grid a {
+	flex: 1;
+	min-width: 200px;
+	background: #1a3c6e;
+	color: #fff;
+	text-decoration: none;
+	text-align: center;
+	padding: 30px 10px;
+	border-radius: 4px;
+	font-size: 16px;
+}
+
+.menu-grid a:hover {
+	background: #14305a;
+}
+
+form label {
+	display: block;
+	margin-top: 14px;
+	margin-bottom: 5px;
+	font-weight: bold;
+	font-size: 14px;
+}
+
+form input[type=text],
+form input[type=email],
+form input[type=password],
+form input[type=date],
+form input[type=number] {
+	width: 100%;
+	padding: 9px;
+	border: 1px solid #ccc;
+	border-radius: 3px;
+	font-size: 14px;
+}
+
+.btn-row {
+	margin-top: 22px;
+}
+
+input[type=submit], input[type=reset], .btn {
+	padding: 9px 22px;
+	border: none;
+	border-radius: 3px;
+	font-size: 14px;
+	cursor: pointer;
+	margin-right: 10px;
+}
+
+input[type=submit], .btn-primary {
+	background: #1a3c6e;
+	color: #fff;
+}
+
+input[type=submit]:hover {
+	background: #14305a;
+}
+
+input[type=reset] {
+	background: #ddd;
+	color: #333;
+}
+
+.msg {
+	padding: 10px 15px;
+	border-radius: 3px;
+	margin-bottom: 15px;
+	font-size: 14px;
+}
+
+.msg.success {
+	background: #dff5e1;
+	color: #1e6b30;
+	border: 1px solid #b7e6c1;
+}
+
+.msg.error {
+	background: #fbe1e1;
+	color: #8a1f1f;
+	border: 1px solid #f3b8b8;
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+	margin-top: 15px;
+	font-size: 14px;
+}
+
+table th, table td {
+	border: 1px solid #ddd;
+	padding: 8px 10px;
+	text-align: left;
+}
+
+table th {
+	background: #1a3c6e;
+	color: #fff;
+}
+
+table tr:nth-child(even) {
+	background: #f7f9fc;
+}
+
+.action-link {
+	margin-right: 8px;
+	font-size: 13px;
+}
+
+.back-link {
+	display: inline-block;
+	margin-top: 18px;
+	font-size: 14px;
+	color: #1a3c6e;
+}
